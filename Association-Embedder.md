@@ -1,5 +1,3 @@
-# Association Embedder
-
 The Association Embedder enables the user to include associated records into the scope. Let's assume the following relationships:
 
 ```ruby
