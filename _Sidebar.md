@@ -1,4 +1,4 @@
-**Built-in-Filters**
+**Built-in Filters**
 
 - [[Association Embedder|Association-Embedder]]
 - [[Association Includer|Association Includer]]
