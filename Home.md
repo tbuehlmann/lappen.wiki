@@ -2,8 +2,8 @@
 
 Lappen has a set of built-in Filters that are outright available in your application.
 
-- [[Association-Embedder]]
-- [[Association-Includer]]
+- [[Association Embedder|Association-Embedder]]
+- [[Association Includer|Association-Includer]]
 - Comparable
 - Draper
 - Exactly
