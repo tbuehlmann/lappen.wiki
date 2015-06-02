@@ -28,11 +28,11 @@ params = {include: 'reviews,images'}
 products = ProductFilterStack.perform(Product.all, params)
 ```
 
-The include and delimiter keys can be changed, though:
+The include key and delimiter can be changed, though:
 
 ```ruby
 class ProductFilterStack < Lappen::FilterStack
-  use AssociationEmbedder, :reviews, :images, delimiter: ';', include_key: 'associate'
+  use AssociationEmbedder, :reviews, :images, delimiter: ';', include_key: :embed
 end
 ```
 
