@@ -12,3 +12,5 @@ class ProductFilterStack < Lappen::FilterStack
   use AssociationIncluder, :reviews, :images
 end
 ```
+
+Calling `ProductFilterStack.perform(Product.all)` will be equal to calling `Product.includes(:reviews, :images)`.
