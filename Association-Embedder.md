@@ -35,5 +35,4 @@ class ProductFilterStack < Lappen::FilterStack
   use AssociationEmbedder, :reviews, :images, delimiter: ';', include_key: :embed
 end
 ```
-
-The Association Embedder supports direct associations, nested associations are not supported.
+The Association Embedder uses the [[Association-Includer]] under the hood. It supports direct associations, nested associations are not supported.
