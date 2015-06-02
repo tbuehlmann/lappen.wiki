@@ -13,4 +13,4 @@ class ProductFilterStack < Lappen::FilterStack
 end
 ```
 
-Calling `ProductFilterStack.perform(Product.all)` will be equal to calling `Product.includes(:reviews, :images)`.
+The Filter Stack will then call `.includes(:reviews, :images)` on the provided scope.
