@@ -6,7 +6,7 @@ Lappen has a set of built-in Filters that are outright available in your applica
 - [[Association Includer|Association-Includer]]
 - Comparable
 - Draper
-- Exactly
+- Equal
 - Kaminari
 - Orderer
 - Pundit
