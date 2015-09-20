@@ -4,7 +4,7 @@ Lappen has a set of built-in Filters that are outright available in your applica
 
 - [[Association Embedder|Association-Embedder]]
 - [[Association Includer|Association-Includer]]
-- [[Association Includer|Comparable]]
+- [[Comparable|Comparable]]
 - Draper
 - Equal
 - Kaminari
