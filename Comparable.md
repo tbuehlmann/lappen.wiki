@@ -25,4 +25,19 @@ The Filter uses Rails' (or rather: Arel's) greater/less than or equal logic, so 
 
 ## Using a custom Parser
 
-TODO.
+Per default, all input values are used directly by the Filter. If you have to parse input values before using them in the Filter, you can use a custom Parser.
+
+Let's say you get input in the form of an UNIX timestamp for a `Time`/`DateTime` attribute. You can then write your own Parser that have to respond to the `parse` method:
+
+```ruby
+class TimeParser
+  def parse(time)
+    Time.at(time)
+  end
+end
+
+class ProductFilterStack < Lappen::FilterStack
+  use Lappen::Filters::Comparable, :price
+  use Lappen::Filters::Comparable, :created_at, parser: TimeParser.new
+end
+```
