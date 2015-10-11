@@ -17,7 +17,7 @@ end
 The Filter looks for attributes in a `filter` subhash of params per default:
 
 ```ruby
-params = {'filter' => {title: 'Raiders of the Lost Ark DVD'}}
+params = {filter: {title: 'Raiders of the Lost Ark DVD'}}
 products = ProductFilterStack.perform(Product.all, params)
 ```
 
