@@ -25,7 +25,7 @@ This behaviour can be changed when providing a `filter_key` option to the Filter
 
 ```ruby
 class ProductFilterStack < Lappen::FilterStack
-  use Lappen::Filters::Equal, :id, :price, :title, filter_key: :custom_filter_key
+  use Lappen::Filters::Equal, :id, :title, filter_key: :custom_filter_key
 end
 ```
 
