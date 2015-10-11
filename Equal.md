@@ -51,7 +51,7 @@ Time
 The Filter uses Rails' (or rather: Arel's) equal logic, so it will work for various input types like `String`, `Integer` and others. It's also possible to provide an Array with various values. As long as all elements of that array are filterable values, the Filter will apply. Example:
 
 ```ruby
-params = {'filter' => {id: [1,2,3]}
+params = {filter: {id: [1,2,3]}
 products = ProductFilterStack.perform(Product.all, params)
 ```
 
