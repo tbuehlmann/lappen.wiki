@@ -4,3 +4,4 @@
 - [[Association Includer|Association Includer]]
 - [[Comparable|Comparable]]
 - [[Draper|Draper]]
+- [[Equal|Equal]]
