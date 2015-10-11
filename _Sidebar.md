@@ -2,3 +2,4 @@
 
 - [[Association Embedder|Association-Embedder]]
 - [[Association Includer|Association Includer]]
+- [[Comparable|Comparable]]
