@@ -7,6 +7,6 @@ Lappen has a set of built-in Filters that are outright available in your applica
 - [[Comparable|Comparable]]
 - [[Draper|Draper]]
 - [[Equal|Equal]]
-- Kaminari
+- [[Kaminari|Kaminari]]
 - Orderer
 - Pundit
