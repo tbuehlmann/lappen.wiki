@@ -6,10 +6,10 @@ class ProductFilterStack < Lappen::FilterStack
 end
 ```
 
-The Filter looks for a "page" attribute in the params, which defaults to `Kaminari.config.param_name`, which defaults to `:page`. The Filter also looks for a "per" attribute in the params, which defaults to `:per` and for a "padding" attribute that defaults to :padding. Paginating works like this:
+The Filter looks for a "page" attribute in the params, which defaults to `Kaminari.config.param_name`, which defaults to `:page`. The Filter also looks for a "per" attribute in the params, which defaults to `:per` and for a "padding" attribute that defaults to `:padding`. Paginating works like this:
 
 ```ruby
-params = {page: '2', per: '5', padding: '2'}
+params = {page: '2', per: '5', padding: '1'}
 products = ProductFilterStack.perform(Product.all, params)
 ```
 
@@ -26,12 +26,20 @@ end
 The Filter uses Kaminari's ActiveRecord Scopes.
 
 ```ruby
-params = {page: '2', per: '5', padding: '2'}
+params = {page: '2', per: '5', padding: '1'}
 products = ProductFilterStack.perform(Product.all, params)
 ```
 
 effectively calls:
 
 ```ruby
-Product.page('2').per('5').padding('2')
+Product.page('2').per('5').padding('1')
+```
+
+## Meta Information
+
+The Filter will add Meta information when being called. Using the example above, the following Meta information will be added:
+
+```ruby
+{pagination: {page: 2, per: 5, padding: 1}}
 ```
